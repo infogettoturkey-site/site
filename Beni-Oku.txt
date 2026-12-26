@@ -1,0 +1,35 @@
+GET TO TURKEY TRAVEL AGENCY
+Siteyi kullanma ve güncelleme rehberi
+
+Başlangıç
+
+1. Klasördeki index.html dosyasını Chrome veya Edge ile açın. Kurulum gerekmez. ZIP kullandıysanız önce tüm dosyaları aynı klasöre çıkarın.
+2. Ana sayfada Tur, Otel, Transfer ve Aktivite sekmelerinden birini seçin. Arama alanını boş bırakırsanız o kategorinin tamamını görebilirsiniz.
+3. Tarih ve kişi sayısını seçip ilgili hizmeti açın. Birden fazla hizmeti aynı sepete ekleyebilirsiniz.
+4. Sepetten tarihleri ve kişi sayılarını kontrol edin. Rezervasyon Talebi Oluştur düğmesine basın. Notlarınızı ekleyin. WhatsApp’ta Aç seçeneği mesajı hazırlar. Mesaj ancak kullanıcı WhatsApp’ta Gönder’e bastığında iletilir.
+5. Acente WhatsApp hattı +90 532 427 50 14. İletişim e-postası yfsturizm@gmail.com. Telefonla arama düğmesi yoktur.
+
+Neler çalışır?
+
+• Sayfalar, fotoğraflar, yazı tipi ve simgeler klasörde bulunur. WhatsApp ve e-posta için internet gerekir. WhatsApp’ta gönderilen mesajlar acentenin sipariş görüşmesini başlatır.
+• Favoriler ve sepet aynı tarayıcıda saklanır. Müşteriler arasında ortak bir rezervasyon veritabanı yoktur. Tarayıcı verilerinin silinmesiyle sepet ve favoriler de temizlenir.
+• Takvim tercih içindir. Tedarikçi kontenjanına bağlı değildir. Uçuş, araç, otel ve tur teyidi verilmez. Sistem ödeme almaz.
+• Turlarda yetişkin fiyatı, otellerde iki kişilik oda/gece, transferlerde altı kişilik araç ve ATV’de iki kişilik araç üzerinden yaklaşık toplam gösterilir. Çocukların kesin ücretleri ayrıca teyit edilir.
+• Özel istekler ve çocuk yaşları WhatsApp mesajında belirtilebilir. Kimlik veya kart bilgisi istenmez.
+
+Fiyatları değiştirme
+
+katalog.js dosyasının bir kopyasını yedekleyin. Dosyayı sağ tıklayıp Not Defteri ile açın. Başındaki PRICES bölümünde hizmet kodunun karşısındaki tam sayıyı güncelleyin. Örneğin kapadokya için 7650 değerini 8100 yapabilirsiniz. Binlik ayırıcı veya TL işareti kullanmayın. Virgülleri koruyun ve dosyayı UTF-8 olarak kaydedin. Sayfayı Ctrl + F5 ile yenileyin. Aynı tutar kart, detay, sepet ve mesajda kullanılır.
+
+Fiyat-Arastirmasi.txt dosyasında örnek alınan ilanlar bulunur. Tutarlar acentenin bağlayıcı teklifleri değildir. Gerçek maliyetleri, kur ve tarih farklarını ekleyerek yayına çıkmadan önce kontrol edin.
+
+Yayın hazırlığı
+
+Site 36 HTML sayfasından, katalog.js dosyasından ve assets klasöründen oluşur. Bu parçaları aynı dizin yapısıyla kullanın. Beni-Oku.txt ve Fiyat-Arastirmasi.txt iç kullanım içindir. Sunucuya yüklenmeleri gerekmez. assets/photos altındaki kaynak dosyalarında Pexels ile Unsplash fotoğraf bağlantıları vardır.
+
+Alan adı ve herkese açık yayın, masaüstündeki dosyalardan bağımsızdır. Klasörde yapılan değişiklikler çevrimiçi kopyalara kendiliğinden aktarılmaz. Yayın için farklı bir hizmet seçerseniz statik site desteği ve HTTPS yeterlidir. Ziyaretçi bağlantılarını, özellikle WhatsApp geçişini, yayındaki adresten de deneyin.
+
+Tur programları öneridir. Otel adları, araçlar, görseller ve hizmet kapsamı temsilidir. Halka açmadan önce gerçek çıkışları, müsaitliği, tedarikçi fiyatlarını, işletme ve belge bilgilerini, sözleşme, iptal ve gizlilik metinlerini acentenizin koşullarına göre kontrol edin.
+
+Acente Kurucusu    Gökhan Gümüş
+Site Kurucusu      Yafes GÜMÜŞ
