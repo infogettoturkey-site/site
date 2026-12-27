@@ -9,6 +9,14 @@ Başlangıç
 4. Sepetten tarihleri ve kişi sayılarını kontrol edin. Rezervasyon Talebi Oluştur düğmesine basın. Notlarınızı ekleyin. WhatsApp’ta Aç seçeneği mesajı hazırlar. Mesaj ancak kullanıcı WhatsApp’ta Gönder’e bastığında iletilir.
 5. Acente WhatsApp hattı +90 532 427 50 14. İletişim e-postası yfsturizm@gmail.com. Telefonla arama düğmesi yoktur.
 
+Dil seçimi
+
+Üstteki dünya simgesine basıp Türkçe, İngilizce, Almanca, Rusça, Arapça, Fransızca veya İspanyolca seçebilirsiniz. İlk açılış dili Türkçedir. Tarayıcı izin verirse seçiminiz kaydedilir. Bağlantıda dil kodu varsa önce o dil açılır. Örneğin index.html?lang=en İngilizce ana sayfayı açar.
+
+Dil değiştirdiğinizde açık sayfa, sepet, favoriler ve henüz gönderilmemiş form alanları korunur. Açıklamalar, tarihler ve hazırlanan mesaj seçilen dile uyarlanır. Kendi yazdığınız metinler çevrilmez. Fiyatların para birimi her dilde Türk lirasıdır. Türkçede TL, diğer dillerde TRY gösterilir.
+
+Arayüz çevirileri assets/languages.js, hizmet çevirileri assets/travel-text.js ve dil menüsünün stilleri assets/language.css içindedir. Türkçe hizmet metinleri ve tüm fiyatlar katalog.js içindedir. Bir program değişirse aynı hizmet kodunun altındaki diğer altı dilin metnini de güncelleyin. Alt klasördeki get-to-turkey-agency ayrı bir site sürümüdür ve kendi dosyalarını kullanır.
+
 Neler çalışır?
 
 • Sayfalar, fotoğraflar, yazı tipi ve simgeler klasörde bulunur. WhatsApp ve e-posta için internet gerekir. WhatsApp’ta gönderilen mesajlar acentenin sipariş görüşmesini başlatır.
