@@ -1,0 +1,34 @@
+name: Publish Get to Turkey
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [gettoturkey-yayin.zip, .github/workflows/publish-site.yml]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: get-to-turkey-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate static release
+        run: |
+          unzip -tq gettoturkey-yayin.zip
+          unzip -q gettoturkey-yayin.zip -d dist
+          test -s dist/index.html
+          test -s dist/sitemap.xml
+          test -s dist/assets/photos/kapadokya.960.webp
+          test "$(cat dist/CNAME)" = gettoturkey.com
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4
+        id: deployment
