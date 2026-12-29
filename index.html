@@ -22,5 +22,229 @@
 </head>
 <body data-page="index">
 <div id="app"></div>
+
+<!-- Trusted by Travelers Worldwide Bölümü -->
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Lora:wght@500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+  .trust-widget {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    background-color: #ffffff;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    box-sizing: border-box;
+    overflow-x: clip;
+  }
+
+  .trust-widget *,
+  .trust-widget *::before,
+  .trust-widget *::after {
+    box-sizing: border-box;
+  }
+
+  .trust-widget .tw-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 36px;
+  }
+
+  .trust-widget .tw-header::before,
+  .trust-widget .tw-header::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #e2e8f0;
+  }
+
+  .trust-widget .tw-title {
+    font-family: 'Lora', Georgia, 'Times New Roman', serif;
+    font-size: 15.5px;
+    font-weight: 500;
+    color: #1e293b;
+    margin: 0;
+    white-space: nowrap;
+    letter-spacing: -0.01em;
+  }
+
+  .trust-widget .tw-logos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding-bottom: 8px;
+  }
+
+  .trust-widget .tw-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 0;
+    padding: 0 18px;
+    position: relative;
+    white-space: nowrap;
+  }
+
+  .trust-widget .tw-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 28px;
+    background-color: #eef2f6;
+  }
+
+  .trust-widget .g-reviews { display: flex; align-items: center; gap: 6px; }
+  .trust-widget .g-reviews-text { display: flex; flex-direction: column; line-height: 1.05; }
+  .trust-widget .g-reviews-title { font-size: 15.5px; font-weight: 800; color: #1b2a6b; letter-spacing: -0.02em; }
+  .trust-widget .g-stars { display: flex; gap: 1.5px; margin-top: 2px; }
+
+  .trust-widget .tripadvisor { display: flex; align-items: center; gap: 7px; }
+  .trust-widget .tripadvisor-text { font-size: 17px; font-weight: 800; color: #000000; letter-spacing: -0.03em; }
+
+  .trust-widget .trustpilot { display: flex; align-items: center; gap: 6px; }
+  .trust-widget .trustpilot-text { font-size: 18px; font-weight: 700; color: #191919; letter-spacing: -0.02em; }
+
+  .trust-widget .viator-text { font-size: 29px; font-weight: 800; color: #186b6d; letter-spacing: -0.04em; line-height: 1; }
+
+  .trust-widget .gyg { display: flex; flex-direction: column; align-items: flex-start; line-height: 0.92; font-size: 12px; font-weight: 800; color: #ff5533; letter-spacing: -0.02em; }
+
+  .trust-widget .travelstride { display: flex; align-items: center; font-size: 21px; letter-spacing: -0.03em; }
+  .trust-widget .ts-travel { font-weight: 800; color: #1f2937; }
+  .trust-widget .ts-stride { font-weight: 600; color: #0f766e; display: inline-flex; align-items: center; }
+
+  .trust-widget .klook { display: flex; align-items: center; gap: 7px; }
+  .trust-widget .klook-text { font-size: 23px; font-weight: 800; color: #ff5b00; letter-spacing: -0.03em; }
+
+  .trust-widget .lonely-planet { display: flex; align-items: center; gap: 5px; font-size: 18px; font-weight: 800; color: #0057d9; letter-spacing: -0.03em; }
+
+  @media (max-width: 1024px) {
+    .trust-widget .tw-logos { flex-wrap: wrap; justify-content: center; gap: 20px 0; }
+    .trust-widget .tw-item { flex: 0 0 25%; padding: 6px 10px; white-space: normal; }
+    .trust-widget .tw-item:nth-child(4)::after { display: none; }
+  }
+
+  @media (max-width: 640px) {
+    .trust-widget .tw-header { gap: 10px; margin-bottom: 24px; }
+    .trust-widget .tw-title { font-size: 14px; white-space: normal; text-align: center; }
+    .trust-widget .tw-item { flex: 0 0 50%; padding: 6px 8px; white-space: normal; }
+    .trust-widget .tw-item::after { display: none; }
+    .trust-widget .viator-text { font-size: 24px; }
+    .trust-widget .travelstride { font-size: 18px; }
+    .trust-widget .klook-text { font-size: 20px; }
+    .trust-widget .lonely-planet { font-size: 16px; }
+  }
+</style>
+
+<section class="trust-widget">
+  <div class="tw-header">
+    <h2 class="tw-title">Trusted by Travelers Worldwide</h2>
+  </div>
+
+  <div class="tw-logos">
+    <div class="tw-item">
+      <div class="g-reviews">
+        <svg width="30" height="30" viewBox="0 0 24 24">
+          <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+          <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+          <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+          <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+        </svg>
+        <div class="g-reviews-text">
+          <span class="g-reviews-title">Reviews</span>
+          <div class="g-stars">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tw-item">
+      <div class="tripadvisor">
+        <svg width="28" height="28" viewBox="0 0 32 32">
+          <circle cx="16" cy="16" r="15" fill="#00EB5B"/>
+          <circle cx="11.5" cy="16.5" r="4.2" fill="none" stroke="#000" stroke-width="1.8"/>
+          <circle cx="20.5" cy="16.5" r="4.2" fill="none" stroke="#000" stroke-width="1.8"/>
+          <circle cx="11.5" cy="16.5" r="1.5" fill="#000"/>
+          <circle cx="20.5" cy="16.5" r="1.5" fill="#000"/>
+          <path d="M16 17.5l-1.8 3h3.6z" fill="#000"/>
+          <path d="M7.5 12.2c2.5-1.5 5.5-2.2 8.5-2.2s6 .7 8.5 2.2" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="tripadvisor-text">Tripadvisor</span>
+      </div>
+    </div>
+
+    <div class="tw-item">
+      <div class="trustpilot">
+        <svg width="26" height="26" viewBox="0 0 24 24">
+          <path fill="#00B67A" d="M12 1.5l3.09 9.5h9.91l-8.02 5.83 3.06 9.42L12 20.42l-8.04 5.83 3.06-9.42L-1 11h9.91z"/>
+          <path fill="#005128" d="M12 16.5l3.5-2.55.9 2.75z"/>
+        </svg>
+        <span class="trustpilot-text">Trustpilot</span>
+      </div>
+    </div>
+
+    <div class="tw-item">
+      <span class="viator-text">viator</span>
+    </div>
+
+    <div class="tw-item">
+      <div class="gyg">
+        <span>GET</span>
+        <span>YOUR</span>
+        <span>GUIDE</span>
+      </div>
+    </div>
+
+    <div class="tw-item">
+      <div class="travelstride">
+        <span class="ts-travel">Travel</span>
+        <span class="ts-stride">
+          <svg width="16" height="16" viewBox="0 0 24 24" style="margin-right: -3px; margin-top: -10px;">
+            <path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z" fill="#f59e0b"/>
+          </svg>
+          Stride
+        </span>
+      </div>
+    </div>
+
+    <div class="tw-item">
+      <div class="klook">
+        <svg width="28" height="28" viewBox="0 0 36 36">
+          <path d="M18 4a4 4 0 0 1 4 4v5a2 2 0 0 1-4 0V8a4 4 0 0 1 0-4z" fill="#ff5b00"/>
+          <path d="M29 10a4 4 0 0 1-1.5 5.4l-4.3 2.5a2 2 0 0 1-2-3.4l4.3-2.5A4 4 0 0 1 29 10z" fill="#ffc400"/>
+          <path d="M29 26a4 4 0 0 1-5.4 1.5l-4.3-2.5a2 2 0 0 1 2-3.4l4.3 2.5A4 4 0 0 1 29 26z" fill="#00b4ff"/>
+          <path d="M18 32a4 4 0 0 1-4-4v-5a2 2 0 0 1 4 0v5a4 4 0 0 1 0 4z" fill="#ff2e63"/>
+          <path d="M7 26a4 4 0 0 1 1.5-5.4l4.3-2.5a2 2 0 0 1 2 3.4l-4.3 2.5A4 4 0 0 1 7 26z" fill="#7c3aed"/>
+          <path d="M7 10a4 4 0 0 1 5.4-1.5l4.3 2.5a2 2 0 0 1-2 3.4l-4.3 2.5A4 4 0 0 1 7 10z" fill="#00d084"/>
+        </svg>
+        <span class="klook-text">klook</span>
+      </div>
+    </div>
+
+    <div class="tw-item">
+      <div class="lonely-planet">
+        <span>lonely</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="10" fill="#0057d9"/>
+          <path d="M7 10c1.5-1 3-1 4 0s2 2 4 1c1.5-.7 2.5-2 2.5-2" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <path d="M6 15c2 0 3.5-1 5-1s3 1.5 5 1" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>planet</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <noscript><h1>Türkiye ve Mısır Turları, Oteller ve Transfer</h1><p>Get to Turkey Travel Agency ile Türkiye ve Mısır turlarını, otelleri, özel transferleri ve aktiviteleri keşfedin. WhatsApp üzerinden seyahatinizi planlayın.</p><p>Siteyi kullanmak için JavaScript’i etkinleştirin.</p><a href="https://wa.me/905324275014">WhatsApp üzerinden yazın</a></noscript>
 </body></html>
