@@ -423,3 +423,42 @@ restoreDraft();
 window.addEventListener('pageshow',e=>{if(e.persisted){favs=read('fav').filter(id=>item(id));cart=read('cart').filter(c=>item(c.id));refreshBadges();if($('#dialog').open)$('#dialog').close();if(['sepet','rezervasyon','favoriler'].includes(page))location.reload();$$('[data-fav]').forEach(b=>{b.classList.toggle('loved',favs.includes(b.dataset.fav));b.setAttribute('aria-pressed',String(favs.includes(b.dataset.fav)))})}},{signal:listeners.signal});
 }
 mount(currentLanguage());
+
+window.addEventListener('load',function(){
+ if(document.body.dataset.page!=='index'||document.getElementById('gt-force-rev'))return;
+ var style=document.createElement('style');
+ style.textContent=`
+  #gt-force-rev{width:100%;max-width:1280px;margin:40px auto;padding:30px 16px;box-sizing:border-box;font-family:sans-serif;position:relative;z-index:999;background:#f8fafc;border-radius:12px}
+  #gt-force-rev .gt-badges{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
+  #gt-force-rev .gt-badges a{display:flex;align-items:center;gap:10px;padding:12px 20px;border:1px solid #cbd5e1;border-radius:10px;text-decoration:none;color:#0f172a;background:#fff;font-weight:bold}
+  #gt-force-rev .gt-badges img{height:32px;width:auto}
+  #gt-force-rev .gt-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  #gt-force-rev .gt-cards article{padding:18px;border:1px solid #e2e8f0;border-radius:10px;background:#fff}
+  #gt-force-rev .gt-cards b{color:#f5b301;display:block;margin-bottom:6px;font-size:18px}
+  #gt-force-rev .gt-cards p{margin:0 0 10px;color:#334155;font-style:italic}
+  #gt-force-rev .gt-cards span{font-size:13px;color:#64748b}
+ `;
+ document.head.appendChild(style);
+ var sec=document.createElement('section');
+ sec.id='gt-force-rev';
+ sec.innerHTML=`
+  <div class="gt-badges">
+   <a href="https://www.tripadvisor.com/TRIPADVISOR_LINKINIZ" target="_blank" rel="noopener noreferrer">
+    <img src="assets/photos/tripadvisor.png" alt="TripAdvisor">
+    <span>5.0 / 5.0</span>
+   </a>
+   <a href="https://www.tursab.org.tr/ddsv/BELGE_NUMARANIZ" target="_blank" rel="noopener noreferrer">
+    <img src="assets/photos/tursab.png" alt="TÜRSAB">
+    <span>TÜRSAB · 00000</span>
+   </a>
+  </div>
+  <div class="gt-cards">
+   <article><b>★★★★★</b><p>"Mükemmel tur ve transfer."</p><span>Sarah M.</span></article>
+   <article><b>★★★★★</b><p>"Her şey saatindeydi."</p><span>Ahmet Y.</span></article>
+   <article><b>★★★★★</b><p>"Sorunsuz organizasyon."</p><span>Marco Rossi</span></article>
+  </div>
+ `;
+ var footerEl=document.querySelector('footer');
+ if(footerEl&&footerEl.parentNode)footerEl.parentNode.insertBefore(sec,footerEl);
+ else document.body.appendChild(sec);
+});
