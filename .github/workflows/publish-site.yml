@@ -3,7 +3,11 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [gettoturkey-yayin.zip, .github/workflows/publish-site.yml]
+    paths:
+      - gettoturkey-yayin.zip
+      - .github/workflows/publish-site.yml
+      - 'assets/photos/*.jpeg'
+      - assets/photos/favicon.ico
 permissions:
   contents: read
   pages: write
@@ -27,6 +31,20 @@ jobs:
           test -s dist/sitemap.xml
           test -s dist/assets/photos/kapadokya.960.webp
           test "$(cat dist/CNAME)" = gettoturkey.com
+      - name: Update the six homepage images
+        run: |
+          python3 - <<'PY'
+          import json, shutil
+          from pathlib import Path
+          dest = Path('dist/assets')
+          available = []
+          for name in ('tripadvisor.jpeg', 'viator.jpeg', 'favicon.ico', 'beforetravel.jpeg', 'google.jpeg', 'getyourguide.jpeg'):
+              src = Path('assets/photos') / name
+              if src.is_file() and not src.is_symlink() and src.stat().st_size:
+                  shutil.copyfile(src, dest / 'photos' / name)
+                  available.append(name)
+          (dest / 'strip.js').write_text('globalThis.gttPhotos=' + json.dumps(available) + ';\n')
+          PY
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
