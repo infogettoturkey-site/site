@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - gettoturkey-yayin.zip
+      - neden-get-to-turkey.json
       - .github/workflows/publish-site.yml
       - 'assets/photos/*.jpeg'
       - assets/photos/favicon.ico
@@ -44,6 +45,35 @@ jobs:
                   shutil.copyfile(src, dest / 'photos' / name)
                   available.append(name)
           (dest / 'strip.js').write_text('globalThis.gttPhotos=' + json.dumps(available) + ';\n')
+          PY
+      - name: Publish the three homepage reasons
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from html import escape
+          from pathlib import Path
+          data = json.loads(Path('neden-get-to-turkey.json').read_text(encoding='utf-8-sig'))
+          for lang in ('tr', 'en', 'de', 'ru', 'ar', 'fr', 'es'):
+              items = data[lang]
+              if not isinstance(items, list) or len(items) != 3 or not all(
+                  isinstance(item, dict) and isinstance(item.get('baslik'), str)
+                  and isinstance(item.get('metin'), str) for item in items
+              ):
+                  raise ValueError(f'Expected three items for {lang}')
+              page = Path('dist') / ('' if lang == 'en' else lang) / 'index.html'
+              before, start, tail = page.read_text().partition('<section class="wrap shelf why-gtt"')
+              section, end, after = tail.partition('</section>')
+              if not start or not end:
+                  raise ValueError(f'Missing homepage section for {lang}')
+              pairs = iter(items)
+              def render(match):
+                  row = next(pairs)
+                  return '<h3>' + escape(row['baslik'].strip()) + '</h3><p>' + escape(row['metin'].strip()) + '</p>'
+              section, count = re.subn(r'<h3>.*?</h3><p>.*?</p>', render, section, flags=re.S)
+              if count != 3:
+                  raise ValueError(f'Missing homepage reasons for {lang}')
+              page.write_text(before + start + section + end + after)
+          Path('dist/assets/why.js').write_text('globalThis.gttReasons=' + json.dumps(data) + ';\n')
           PY
       - uses: actions/upload-pages-artifact@v3
         with:

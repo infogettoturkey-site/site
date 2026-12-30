@@ -1,0 +1,100 @@
+{
+  "tr": [
+    {
+      "baslik": "Sizin temponuzda bir rota",
+      "metin": "Kapadokya’da iki gün mü, üç gün mü? Görmek istediğiniz yerleri ve tarihlerinizi söyleyin, size uygun rotayı birlikte planlayalım."
+    },
+    {
+      "baslik": "WhatsApp’ta doğrudan iletişim",
+      "metin": "Otelden alınacağınız saati ya da tur ücretine nelerin dahil olduğunu merak ediyorsanız bize yazın. Rezervasyon öncesinde detayları birlikte netleştirelim."
+    },
+    {
+      "baslik": "Lisanslı kardeş acentemiz",
+      "metin": "Seyahatinizi Get to Turkey ile planlarsınız. Rezervasyon, satış ve ödeme işlemlerinizi kardeş acentemiz Before Travel yürütür. TÜRSAB belge numarası 7651’dir."
+    }
+  ],
+  "en": [
+    {
+      "baslik": "Travel at your own pace",
+      "metin": "Two days in Cappadocia or three? Tell us your dates and the places you want to see. We’ll plan a route that fits your schedule."
+    },
+    {
+      "baslik": "Talk to us on WhatsApp",
+      "metin": "Wondering when you’ll be picked up or what the tour price covers? Message our team and we’ll go through the details before you book."
+    },
+    {
+      "baslik": "Our licensed sister agency",
+      "metin": "You plan your trip with Get to Turkey. Our sister agency, Before Travel (TÜRSAB licence no. 7651), handles bookings, sales and payments."
+    }
+  ],
+  "de": [
+    {
+      "baslik": "Reisen im eigenen Tempo",
+      "metin": "Zwei oder drei Tage in Kappadokien? Nennen Sie uns Ihre Reisedaten und Wunschziele. Gemeinsam planen wir die passende Route."
+    },
+    {
+      "baslik": "Direkter Kontakt per WhatsApp",
+      "metin": "Wann werden Sie abgeholt? Was ist im Preis enthalten? Schreiben Sie uns und wir klären die Details vor der Buchung."
+    },
+    {
+      "baslik": "Unsere lizenzierte Schwesteragentur",
+      "metin": "Sie planen Ihre Reise mit Get to Turkey. Buchung, Verkauf und Zahlungsabwicklung übernimmt unsere Schwesteragentur Before Travel (TÜRSAB-Lizenz Nr. 7651)."
+    }
+  ],
+  "fr": [
+    {
+      "baslik": "À votre rythme",
+      "metin": "Deux ou trois jours en Cappadoce ? Indiquez-nous vos dates et les lieux à découvrir. Nous construirons ensemble votre itinéraire."
+    },
+    {
+      "baslik": "En direct sur WhatsApp",
+      "metin": "À quelle heure partirez-vous de l’hôtel ? Que comprend le tarif ? Écrivez-nous pour préciser ces détails avant de réserver."
+    },
+    {
+      "baslik": "Notre agence sœur agréée",
+      "metin": "Vous préparez votre voyage avec Get to Turkey. Notre agence sœur Before Travel (licence TÜRSAB nº 7651) gère les réservations, les ventes et les paiements."
+    }
+  ],
+  "es": [
+    {
+      "baslik": "Viaja a tu ritmo",
+      "metin": "¿Dos o tres días en Capadocia? Cuéntanos cuándo viajas y qué lugares quieres visitar. Diseñaremos juntos una ruta a tu medida."
+    },
+    {
+      "baslik": "Contacto directo por WhatsApp",
+      "metin": "¿A qué hora te recogen en el hotel? ¿Qué incluye el precio? Escríbenos y aclararemos los detalles antes de que reserves."
+    },
+    {
+      "baslik": "Nuestra agencia hermana autorizada",
+      "metin": "Planificas tu viaje con Get to Turkey. Nuestra agencia hermana Before Travel (licencia TÜRSAB n.º 7651) gestiona las reservas, las ventas y los pagos."
+    }
+  ],
+  "ru": [
+    {
+      "baslik": "В своём ритме",
+      "metin": "Два дня в Каппадокии или три? Расскажите, когда вы едете и что хотите увидеть. Вместе составим подходящий маршрут."
+    },
+    {
+      "baslik": "Связь через WhatsApp",
+      "metin": "Когда вас заберут из отеля? Что входит в цену тура? Напишите нам, и мы уточним детали до бронирования."
+    },
+    {
+      "baslik": "Лицензированное агентство",
+      "metin": "Вы планируете поездку с Get to Turkey. Бронирования, продажи и приём платежей ведёт наше партнёрское агентство Before Travel (лицензия TÜRSAB № 7651)."
+    }
+  ],
+  "ar": [
+    {
+      "baslik": "رحلة على إيقاعك",
+      "metin": "يومان في كابادوكيا أم ثلاثة؟ أخبرنا بمواعيد سفرك والأماكن التي تود زيارتها، ولنخطط معًا لمسار يناسبك."
+    },
+    {
+      "baslik": "تواصل مباشر عبر واتساب",
+      "metin": "متى ستغادر الفندق؟ وماذا يشمل سعر الجولة؟ راسلنا لتوضيح التفاصيل قبل الحجز."
+    },
+    {
+      "baslik": "وكالتنا الشقيقة المرخّصة",
+      "metin": "تخطط لرحلتك مع Get to Turkey، وتتولى وكالتنا الشقيقة Before Travel الحجوزات والمبيعات والمدفوعات بموجب ترخيص TÜRSAB رقم 7651."
+    }
+  ]
+}
